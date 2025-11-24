@@ -1,0 +1,49 @@
+version: '3.8'
+
+services:
+  crm-mysql:
+    image: mysql:8.0
+    container_name: crm-mysql-db
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: crmspringbootapp
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+      - ./src/main/resources/db/migration:/docker-entrypoint-initdb.d
+    networks:
+      - crm-network
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      timeout: 20s
+      retries: 10
+
+  crm-backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: crm-backend-app
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://crm-mysql:3306/crmspringbootapp
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: root
+      JWT_SECRET: crmSecretKeyForJWT1234567890123456789012345678901234567890ABCDEFGHIJ
+      JWT_EXPIRATION: 3600000
+      SPRING_JPA_HIBERNATE_DDL_AUTO: update
+      SPRING_FLYWAY_ENABLED: false
+    ports:
+      - "8080:8080"
+    depends_on:
+      crm-mysql:
+        condition: service_healthy
+    networks:
+      - crm-network
+    restart: unless-stopped
+
+volumes:
+  mysql-data:
+
+networks:
+  crm-network:
+    driver: bridge

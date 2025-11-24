@@ -1,0 +1,38 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.4.10)
+
+2025-11-22T23:09:07.649+05:30  INFO 14100 --- [crm_backend_app] [           main] com.mini_crm.CrmBackendAppApplication    : Starting CrmBackendAppApplication v0.0.1-SNAPSHOT using Java 17.0.1 with PID 14100 (C:\Users\Nikhil\Desktop\crm_backend_app\target\crm_backend_app-0.0.1-SNAPSHOT.jar started by Nikhil in C:\Users\Nikhil\Desktop\crm_backend_app)
+2025-11-22T23:09:07.659+05:30 DEBUG 14100 --- [crm_backend_app] [           main] com.mini_crm.CrmBackendAppApplication    : Running with Spring Boot v3.4.10, Spring v6.2.11
+2025-11-22T23:09:07.661+05:30  INFO 14100 --- [crm_backend_app] [           main] com.mini_crm.CrmBackendAppApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-11-22T23:09:09.714+05:30  INFO 14100 --- [crm_backend_app] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-22T23:09:09.873+05:30  INFO 14100 --- [crm_backend_app] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 133 ms. Found 3 JPA repository interfaces.
+2025-11-22T23:09:13.664+05:30  INFO 14100 --- [crm_backend_app] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-11-22T23:09:13.709+05:30  INFO 14100 --- [crm_backend_app] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-22T23:09:13.712+05:30  INFO 14100 --- [crm_backend_app] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-11-22T23:09:13.867+05:30  INFO 14100 --- [crm_backend_app] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-22T23:09:13.871+05:30  INFO 14100 --- [crm_backend_app] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 6040 ms
+2025-11-22T23:09:14.738+05:30  INFO 14100 --- [crm_backend_app] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-22T23:09:15.164+05:30  INFO 14100 --- [crm_backend_app] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-11-22T23:09:15.410+05:30  INFO 14100 --- [crm_backend_app] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-22T23:09:18.345+05:30  INFO 14100 --- [crm_backend_app] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-22T23:09:18.507+05:30  INFO 14100 --- [crm_backend_app] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-22T23:09:20.850+05:30  INFO 14100 --- [crm_backend_app] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@50b4364
+2025-11-22T23:09:20.857+05:30  INFO 14100 --- [crm_backend_app] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-22T23:09:21.134+05:30  WARN 14100 --- [crm_backend_app] [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-22T23:09:21.329+05:30  INFO 14100 --- [crm_backend_app] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.41
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-22T23:09:24.271+05:30  INFO 14100 --- [crm_backend_app] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-22T23:09:24.425+05:30  INFO 14100 --- [crm_backend_app] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
